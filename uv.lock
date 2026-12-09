@@ -841,17 +841,17 @@ wheels = [
 
 [[package]]
 name = "rumdl"
-version = "0.3.9"
+version = "0.3.11"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/6c/ef/85c8508e2ca7dae3b336e37d4e982cb05cb8390496d94fd90d7bdc7c0786/rumdl-0.3.9.tar.gz", hash = "sha256:a3b18319b5998d34d559eda1bab2c5db626583a78989c22fec6b42c3621967da", size = 6260974, upload-time = "2026-11-28T21:08:51.958Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7d/1e/c530a0d61212d52285c83d5d243c80d9ab1aeb43a31933c2513933d9e2d6/rumdl-0.3.11.tar.gz", hash = "sha256:2173d199f8954fa7f5846d9a125936d2c961dd728dac18c0ac255d83f90191fd", size = 6310058, upload-time = "2026-12-05T08:27:44.405Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/2a/b3023e47d1a813ac5bf1c8e3a650a3d673c80118a386b1ad2b998ca7d358/rumdl-0.3.9-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:a5087c0a4d9f49b11b16ada90b2d8cb33325108350edb7b9ac43c60d3bfd88b6", size = 9137058, upload-time = "2026-11-28T21:08:43.27Z" },
-    { url = "https://files.pythonhosted.org/packages/21/f5/3a71fd067455bc59a7ce5e67524774f761df47b64b4627b870e39c7c8b9a/rumdl-0.3.9-py3-none-macosx_11_0_arm64.whl", hash = "sha256:4932845d81b3e25e35dac2b3926969c2aef77a0aed9527afd876501f595bec50", size = 8504171, upload-time = "2026-11-28T21:08:36.381Z" },
-    { url = "https://files.pythonhosted.org/packages/19/6c/7428e579a99e94860807d07c6633ffbb0fffd138d2a54ad7b3c8a7706814/rumdl-0.3.9-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:0d0ff01de5fc336b1b7a1cc6e2e8d23a59876174d5fba2bbee8499f071877dbd", size = 8829228, upload-time = "2026-11-28T21:08:38.639Z" },
-    { url = "https://files.pythonhosted.org/packages/5c/27/ae0fdb8835465c2eaab7cf8421a7daae3bb25d55c395529f56cc75dc5cfc/rumdl-0.3.9-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:0beb26097fefcea93349f247e30dcfafa9346be70e8a6b13464d0ccb1f96774c", size = 9507501, upload-time = "2026-11-28T21:08:47.608Z" },
-    { url = "https://files.pythonhosted.org/packages/14/31/e9a86e3b46a9d96952fd003247261f5284f79b7a1735ee3d7d8b15f8948e/rumdl-0.3.9-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:fb226de9fc64311e49213029d41d2dbd2515e6258e3916216fb0bf53096c57f5", size = 8808563, upload-time = "2026-11-28T21:08:40.805Z" },
-    { url = "https://files.pythonhosted.org/packages/ef/c0/62ffdb5459e8713354db12206e3492c47ce9af694e674740e60c4bcdaf55/rumdl-0.3.9-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:47e41601e38b6f8f8b6e5b317f2932117fb644d8c7a045f554727f2c43a28ee6", size = 9483224, upload-time = "2026-11-28T21:08:49.868Z" },
-    { url = "https://files.pythonhosted.org/packages/5b/a4/86688de4df609a5e9fabeb78d3619830c4665cb07032f736b89db5e1697e/rumdl-0.3.9-py3-none-win_amd64.whl", hash = "sha256:ca9f1ef3bc0e1e592af16bcd72f731d6c0a8efac78f1ea16f829fc1f03eb5fde", size = 9762284, upload-time = "2026-11-28T21:08:45.658Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/b0/ba908a6fbe35b1306f6febc9629a2e1d984625f12ee6fc8314326b2cb947/rumdl-0.3.11-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:4728c414404f072f179fab183858283cb47e9d4dfe6e079a1146e9aaafc5db42", size = 9211970, upload-time = "2026-12-05T08:27:34.831Z" },
+    { url = "https://files.pythonhosted.org/packages/52/89/9fc52b3f5995f33172ab29e0f1db32c33799dac7e811a862d0acacf2c1ab/rumdl-0.3.11-py3-none-macosx_11_0_arm64.whl", hash = "sha256:ee4e7775ec54484f05b953cde1e87eb8b71c1571615fe46de5a1cec28e262390", size = 8576817, upload-time = "2026-12-05T08:27:27.113Z" },
+    { url = "https://files.pythonhosted.org/packages/73/33/c1f20d1d15001109e46eee97b61dabb90fe470d45c45750361b83ef0967d/rumdl-0.3.11-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:e6bb6332a4ef26e74487d20cd09220627f2e26c3fcbdbe774116ad6faab7ab81", size = 8904428, upload-time = "2026-12-05T08:27:29.985Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/ab/507a0a38e7cf992a0c07555c85d0b7a4976fd7d8b8c97c73f168b32c7a8f/rumdl-0.3.11-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:c6d5be7cd371d820886ab74c54f610ccf718f0557d3f21ec0ef702fe8fb8ca7b", size = 9585992, upload-time = "2026-12-05T08:27:39.285Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/b3/ada94378cfe4f05e88eefe4f0bd3f321ea3c02e372d553fbff629f6011b5/rumdl-0.3.11-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:5eae454d8d3b3c7485fe36aaf77875b63060773c11ee47878e6de2eb644ac58e", size = 8882140, upload-time = "2026-12-05T08:27:32.491Z" },
+    { url = "https://files.pythonhosted.org/packages/47/50/b0e395b8f298d7b16201fb5d15d26250a5c720573aeafc5c0a0309b1da42/rumdl-0.3.11-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:6a331c0e1b15b83a5da0243f2cee4b337910ecbe99c8e318d669258a23f1077e", size = 9557275, upload-time = "2026-12-05T08:27:41.794Z" },
+    { url = "https://files.pythonhosted.org/packages/2a/6f/0818f7865a8f81554f62c6507fd8ca8c3ffc2a9d23700c060a068b4961fc/rumdl-0.3.11-py3-none-win_amd64.whl", hash = "sha256:8b50782208219942487bb0070a84bc783b3b224e6605b3ff54beb97ea85eec29", size = 9850376, upload-time = "2026-12-05T08:27:37.022Z" },
 ]
 
 [[package]]
